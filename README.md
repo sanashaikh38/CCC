@@ -3,8 +3,8 @@
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/sanashaikh38/Customer-Complaints-Routing-Engine
-cd Customer-Complaints-Routing-Engine
+git clone https://github.com/sanashaikh38/CCC.git
+cd Customer_complaint_classification_rounting
 ```
 
 ### 2. Create a Virtual Environment
